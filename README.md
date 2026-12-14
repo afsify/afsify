@@ -1,88 +1,120 @@
+<div align="center">
 
 # Muhammed Afsal TP
 
-**Full-Stack Web Developer | React, TypeScript, Node.js & PostgreSQL**
+### Full-Stack Web Developer
 
-I build React interfaces for hospitality and ERP workflows. I’m also building EkaVio, a full-stack operations platform for small businesses.
+**React · TypeScript · Node.js · PostgreSQL**
+
+I build React interfaces for real business workflows and develop full-stack web applications.
+
+**[Portfolio](https://www.afsify.com/)** &nbsp;·&nbsp;
+**[Résumé](https://www.afsify.com/resume)** &nbsp;·&nbsp;
+**[LinkedIn](https://www.linkedin.com/in/afsify/)** &nbsp;·&nbsp;
+**[Email](mailto:afsify2000@gmail.com)**
 
 Kozhikode, India · 1.5+ years of professional software development experience
 
-[**Portfolio**](https://www.afsify.com/) · [LinkedIn](https://www.linkedin.com/in/afsify/) · [Email](mailto:afsify2000@gmail.com)
+*Open to frontend and full-stack development opportunities.*
+
+</div>
 
 ---
 
-## Professional Work
+## Selected Professional Work
 
-**Frontend Developer — Bizforz Solutions Pvt. Ltd.**  
-Mar 2025 – Nov 2026
+Commercial software developed during my time as a **Frontend Developer at Bizforz Solutions Pvt. Ltd.**
 
-### [Le’valor PMS](https://www.afsify.com/projects/levalor-pms)
+`Mar 2025 – Nov 2026`
 
-*Hotel Property Management System*
+### 01 · [Le’valor PMS](https://www.afsify.com/projects/levalor-pms)
 
-Developed React interfaces for reservations, guest management, room operations, check-in, checkout, billing and housekeeping. Integrated REST APIs and built reusable, responsive components for staff-facing workflows.
+**Hotel Property Management System**
 
-**React · REST APIs · Reusable UI Components**
+Owned the React frontend from initial development, building reusable interfaces that supported everyday hotel operations.
 
-### [Connect ERP](https://www.afsify.com/projects/connect-erp)
+My contributions included:
 
-*Institutional Operations Platform*
+- Reservations, guest profiles, room availability and occupancy interfaces.
+- Check-in, checkout, billing and housekeeping workflows.
+- REST API integration and responsive, role-aware navigation.
 
-Implemented and maintained organization-specific interfaces for staff and students, covering attendance, HR, payroll, leave approvals, task management and transport. Collaborated with backend and product teams on API integration and interface improvements.
+`React` `REST APIs` `Reusable Components` `Responsive UI`
 
-**React · TypeScript · Redux Toolkit · Tailwind CSS**
+[Read the case study](https://www.afsify.com/projects/levalor-pms)
+
+### 02 · [Connect ERP](https://www.afsify.com/projects/connect-erp)
+
+**Institutional Operations Platform**
+
+Implemented, improved and maintained organization-specific React interfaces for staff and students within a collaboratively developed ERP product.
+
+My contributions included:
+
+- Attendance, HR, payroll, leave and approval interfaces.
+- Student transport, task management and institutional workflows.
+- REST API integration, production debugging and UI improvements in collaboration with backend and product teams.
+
+`React` `TypeScript` `Redux Toolkit` `Tailwind CSS`
+
+[Read the case study](https://www.afsify.com/projects/connect-erp)
 
 ---
 
-## Independent Projects
+## Currently Building
+
+### 03 · [EkaVio](https://github.com/afsify/ekavio)
+
+**Multi-Tenant SMB Operations Platform**
 
 > [!NOTE]
-> **Currently building [EkaVio](https://github.com/afsify/ekavio)** — a multi-tenant business operations platform. Active development; not yet approved for real customer data.
+> Independent flagship project · Active development  
+> Staging only; not approved for real customer data.
 
-### [EkaVio](https://github.com/afsify/ekavio)
+EkaVio is a modular full-stack application designed to bring everyday small-business operations into a unified, organization-aware workspace.
 
-*Multi-Tenant SMB Operations Platform*
+#### Engineering highlights
 
-An independent full-stack project designed around modular business operations, maintainable architecture and explicit access control.
+- **Multi-tenancy:** Organization and branch-scoped data access.
+- **Identity:** Authentication and revocable server-side sessions.
+- **Authorization:** Membership-based roles and permission enforcement.
+- **Data architecture:** PostgreSQL as the sole normal runtime data authority.
+- **Business architecture:** Subscription entitlements and modular operational workflows.
+- **Engineering quality:** Transactional migrations, Docker environments and automated quality gates.
 
-**Engineering highlights**
+The platform covers operational workflows such as customer management, appointments, attendance and inventory.
 
-- Organization and branch-scoped multi-tenancy
-- Membership-based roles and permission enforcement
-- Authentication with revocable server-side sessions
-- PostgreSQL-backed operational data and subscription entitlements
-- Business workflows for appointments, inventory, attendance, customer management and more
-- Transactional database migrations, Docker environments and automated quality gates
+`React` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Docker`
 
-**React · TypeScript · Node.js · Express.js · PostgreSQL · Docker**
-
-### [Codisify Devlearn](https://github.com/afsify/codisify-devlearn)
-
-*Developer Services & Learning Platform*
-
-A full-stack application combining developer services, course discovery, user authentication, course libraries, community features and real-time messaging.
-
-**React · Redux · Node.js · Express.js · MongoDB · Socket.IO**
-
-### [Chateph Messenger](https://github.com/afsify/chateph-messenger)
-
-*Real-Time Ephemeral Messaging*
-
-A messaging application with username-based entry, live conversations using Socket.IO, responsive chat interfaces and a database-backed 24-hour account expiration mechanism.
-
-**React · Redux · Node.js · Express.js · MongoDB · Socket.IO**
+**[Explore the repository](https://github.com/afsify/ekavio)**
 
 ---
 
-## About Me
+## More Independent Projects
 
-I'm a full-stack web developer with 1.5+ years of professional software development experience, grounded in building React interfaces for commercial hospitality, ERP and business applications.
+### 04 · [Codisify Devlearn](https://github.com/afsify/codisify-devlearn)
 
-My professional frontend experience includes REST API integration, reusable component development, debugging, responsive interfaces, client requirement discussions and collaboration with backend and product teams.
+**Developer Services & Learning Platform**
 
-Through independent projects, I extend that experience into backend development, relational database design, authentication, authorization and multi-tenant application architecture.
+A full-stack application bringing learning, developer services and community interaction into one platform.
 
-I care about building software that is useful, maintainable and reliable — from the interface to the underlying data.
+Features include user authentication, course discovery, course libraries, developer community features and real-time messaging.
+
+`React` `Redux` `Node.js` `Express.js` `MongoDB` `Socket.IO`
+
+[View repository](https://github.com/afsify/codisify-devlearn)
+
+### 05 · [Chateph Messenger](https://github.com/afsify/chateph-messenger)
+
+**Real-Time Ephemeral Messaging**
+
+A messaging application built around spontaneous, temporary conversations.
+
+Features include username-based entry, Socket.IO-powered messaging, responsive chat interfaces and database-backed 24-hour account expiration.
+
+`React` `Redux` `Node.js` `Express.js` `MongoDB` `Socket.IO`
+
+[View repository](https://github.com/afsify/chateph-messenger)
 
 ---
 
@@ -105,11 +137,37 @@ Multi-tenant architecture · Role-based access control · Reusable components ·
 
 ---
 
+## About Me
+
+My background combines professional frontend development with independent full-stack engineering.
+
+During my time at Bizforz Solutions, I worked on commercial hospitality, ERP and business applications, collaborating with clients, backend developers and product teams. My responsibilities included interface development, API integration, production debugging, requirement discussions, demos and user acceptance testing.
+
+Through independent projects like EkaVio, I extend that experience into backend architecture, relational database design, authentication, authorization and maintainable application development.
+
+I enjoy turning complex business requirements into intuitive interfaces and reliable software.
+
+---
+
 ## Let's Connect
 
-Open to full-stack and frontend development opportunities, freelance projects and meaningful engineering collaborations.
+I'm open to frontend and full-stack roles, freelance development projects and engineering collaborations.
 
-- **Portfolio:** [afsify.com](https://www.afsify.com/)
-- **LinkedIn:** [linkedin.com/in/afsify](https://www.linkedin.com/in/afsify/)
-- **Email:** [afsify2000@gmail.com](mailto:afsify2000@gmail.com)
-- **Freelance:** [Hire me on Fiverr for React & Next.js bug fixes](https://www.fiverr.com/s/1EbdqD6)
+**Portfolio:** [afsify.com](https://www.afsify.com/)  
+**Résumé:** [View professional résumé](https://www.afsify.com/resume)  
+**LinkedIn:** [linkedin.com/in/afsify](https://www.linkedin.com/in/afsify/)  
+**Email:** [afsify2000@gmail.com](mailto:afsify2000@gmail.com)
+
+**Freelance services**
+
+[Hire me on Fiverr for React & Next.js bug fixes](https://www.fiverr.com/s/1EbdqD6)
+
+---
+
+<div align="center">
+
+<sub>Thoughtful interfaces. Maintainable architecture. Practical software.</sub>
+
+**[afsify.com](https://www.afsify.com/)**
+
+</div>
