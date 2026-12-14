@@ -3,9 +3,11 @@
 
 **Full-Stack Web Developer | React, TypeScript, Node.js & PostgreSQL**
 
+I build React interfaces for hospitality and ERP workflows. I’m also building EkaVio, a full-stack operations platform for small businesses.
+
 Kozhikode, India · 1.5+ years of professional software development experience
 
-[**Portfolio ↗**](https://www.afsify.com/) · [LinkedIn](https://www.linkedin.com/in/afsify/) · [Email](mailto:afsify2000@gmail.com)
+[**Portfolio**](https://www.afsify.com/) · [LinkedIn](https://www.linkedin.com/in/afsify/) · [Email](mailto:afsify2000@gmail.com)
 
 ---
 
@@ -14,7 +16,7 @@ Kozhikode, India · 1.5+ years of professional software development experience
 **Frontend Developer — Bizforz Solutions Pvt. Ltd.**  
 Mar 2025 – Nov 2026
 
-### [Le’valor PMS ↗](https://www.afsify.com/projects/levalor-pms)
+### [Le’valor PMS](https://www.afsify.com/projects/levalor-pms)
 
 *Hotel Property Management System*
 
@@ -22,7 +24,7 @@ Developed React interfaces for reservations, guest management, room operations, 
 
 **React · REST APIs · Reusable UI Components**
 
-### [Connect ERP ↗](https://www.afsify.com/projects/connect-erp)
+### [Connect ERP](https://www.afsify.com/projects/connect-erp)
 
 *Institutional Operations Platform*
 
@@ -37,7 +39,7 @@ Implemented and maintained organization-specific interfaces for staff and studen
 > [!NOTE]
 > **Currently building [EkaVio](https://github.com/afsify/ekavio)** — a multi-tenant business operations platform. Active development; not yet approved for real customer data.
 
-### [EkaVio ↗](https://github.com/afsify/ekavio)
+### [EkaVio](https://github.com/afsify/ekavio)
 
 *Multi-Tenant SMB Operations Platform*
 
@@ -54,7 +56,7 @@ An independent full-stack project designed around modular business operations, m
 
 **React · TypeScript · Node.js · Express.js · PostgreSQL · Docker**
 
-### [Codisify Devlearn ↗](https://github.com/afsify/codisify-devlearn)
+### [Codisify Devlearn](https://github.com/afsify/codisify-devlearn)
 
 *Developer Services & Learning Platform*
 
@@ -62,7 +64,7 @@ A full-stack application combining developer services, course discovery, user au
 
 **React · Redux · Node.js · Express.js · MongoDB · Socket.IO**
 
-### [Chateph Messenger ↗](https://github.com/afsify/chateph-messenger)
+### [Chateph Messenger](https://github.com/afsify/chateph-messenger)
 
 *Real-Time Ephemeral Messaging*
 
@@ -110,3 +112,4 @@ Open to full-stack and frontend development opportunities, freelance projects an
 - **Portfolio:** [afsify.com](https://www.afsify.com/)
 - **LinkedIn:** [linkedin.com/in/afsify](https://www.linkedin.com/in/afsify/)
 - **Email:** [afsify2000@gmail.com](mailto:afsify2000@gmail.com)
+- **Freelance:** [Hire me on Fiverr for React & Next.js bug fixes](https://www.fiverr.com/s/1EbdqD6)
